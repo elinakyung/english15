@@ -1,7 +1,7 @@
 {
   "name": "15분 영어",
   "short_name": "15분 영어",
-  "description": "단어 복습·퀴즈·따라 말하기를 하루 15분 루틴으로",
+  "description": "한국어 보고 영어로 직접 말하기 + 간격 복습, 하루 15분",
   "lang": "ko",
   "start_url": "./#home",
   "scope": "./",

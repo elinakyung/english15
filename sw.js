@@ -1,5 +1,5 @@
 /* 오프라인 캐시. 앱 파일을 바꾸면 VERSION 숫자를 올려야 폰에 새 버전이 받아져요. */
-const VERSION = "eng15-v3";
+const VERSION = "eng15-v4";
 const FILES = ["./", "index.html", "deck.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
